@@ -484,6 +484,26 @@
     ],
     "website": "https://artists.bandsintown.com/support/events-widget"
   },
+  "BaniHub": {
+    "cats": [
+      1,
+      6
+    ],
+    "description": "BaniHub is an eCommerce SaaS platform.",
+    "headers": {
+      "X-Powered-By": "BaniHub"
+    },
+    "icon": "BaniHub.svg",
+    "meta": {
+      "generator": "BaniHub"
+    },
+    "dom": {
+      "window.BaniHub": {
+        "exists": true
+      }
+    },
+    "website": "https://banihub.com/"
+  },
   "Bandwango": {
     "cats": [
       97
